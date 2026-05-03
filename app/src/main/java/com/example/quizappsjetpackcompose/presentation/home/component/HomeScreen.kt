@@ -43,6 +43,7 @@ fun HomeScreen(
     state: StateHomeScreen,
     event :(EventHomeScreen)-> Unit,
     navController: NavController,
+    onLogout: () -> Unit = {},
 ) {
 
     Column(
@@ -50,7 +51,7 @@ fun HomeScreen(
             .background(colorResource(R.color.Blackish))
             .verticalScroll(rememberScrollState()),
     ) {
-        HomeHeader()
+        HomeHeader(onLogout = onLogout)
 
         Spacer(modifier = Modifier.height(SmallSpacerHeight))
         AppDropDownMenu(
@@ -94,6 +95,5 @@ fun HomeScreen(
 
     }
 }
-
 
 
