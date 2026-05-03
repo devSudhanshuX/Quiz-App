@@ -12,6 +12,7 @@ const val ARG_KEY_TOTAL_QUESTIONS = "ak_total_questions"
 
 
 sealed class Routes(val route: String){
+    object AuthScreen : Routes(route = "auth_screen")
     object HomeScreen : Routes(route = "home_screen")
     object QuizScreen : Routes(route = "quiz_screen/{$ARG_KEY_QUIZ_NUMBER}/{$ARG_KEY_QUIZ_CATEGORY}/{$ARG_KEY_QUIZ_DIFFICULTY}/{$ARG_KEY_QUIZ_TYPE}"){
 

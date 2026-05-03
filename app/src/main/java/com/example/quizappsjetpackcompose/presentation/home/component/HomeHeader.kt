@@ -1,6 +1,7 @@
 package com.example.quizappsjetpackcompose.presentation.home.component
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -30,7 +31,9 @@ import com.example.quizappsjetpackcompose.ui.theme.Dimens
 
 @Preview
 @Composable
-fun HomeHeader(){
+fun HomeHeader(
+    onLogout: () -> Unit = {},
+){
     Box(
         modifier = Modifier
             .fillMaxWidth()
@@ -69,6 +72,7 @@ fun HomeHeader(){
                 imageVector = Icons.Filled.Person, contentDescription = null,
                 modifier = Modifier
                     .weight(1f)
+                    .clickable { onLogout() }
                     .size(Dimens.MediumIconSize),
                 tint = colorResource(R.color.Splash)
             )

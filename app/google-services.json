@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "372028032578",
+    "project_id": "quiz-app-cf8d8",
+    "storage_bucket": "quiz-app-cf8d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372028032578:android:84d17db816f508afdacfdb",
+        "android_client_info": {
+          "package_name": "com.example.quizappsjetpackcompose"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "372028032578-qmfmbss8ouinjdpjsr4e92t5eno0263m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_WNKjiNpnQAsFG4hX5sgAJw06UPkmR18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "372028032578-20vsio61si436vsfm4ord73rt1cbdbeh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

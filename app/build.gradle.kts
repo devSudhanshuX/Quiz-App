@@ -16,6 +16,10 @@ plugins {
 
 }
 
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
+
 android {
     namespace = "com.example.quizappsjetpackcompose"
     compileSdk = 36
@@ -106,6 +110,10 @@ dependencies {
 
 
     implementation(libs.androidx.hilt.lifecycle.viewmodel.compose)
+
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.auth)
+    implementation(libs.firebase.firestore)
 
 
 }
